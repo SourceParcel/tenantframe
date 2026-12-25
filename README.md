@@ -69,6 +69,7 @@ Stripe, email and social sign-in are optional while you develop. Emails are prin
 
 - This is a separate API and a React app. It is not a Next.js project.
 - Billing covers one Stripe price for each organization. Several plans, usage-based pricing and per-seat pricing are yours to add.
+- Billing is tested against Stripe's mock server. Make a payment in Stripe's test mode before you go live.
 - API keys are ready to issue, and a function checks them, but no endpoint accepts them out of the box. You choose which of yours do.
 - No third-party integrations are included. You get the framework for them and a guide with examples.
 - SSO and directory sync follow the formats of Okta and Microsoft Entra ID, and the automated tests cover both. Test with your customer's provider before you promise a date.
@@ -82,16 +83,20 @@ Stripe, email and social sign-in are optional while you develop. Emails are prin
 
 One-time payment, no subscription.
 
-| License | Who can use it | Price at launch |
-|---|---|---|
-| **Solo** | One developer | $199 |
-| **Team** | Everybody working for one company | $449 |
+| License | Who can use it | Price at launch | |
+|---|---|---|---|
+| **Solo** | One developer | $199 | [Buy](https://buy.polar.sh/polar_cl_KrL85qlpviJwntRLDzAeV8WSjZITTZDAoAJjl3vYRVp) |
+| **Team** | Everybody working for one company | $449 | [Buy](https://buy.polar.sh/polar_cl_mvhBFugQGaKxtWpEnYoDPXbGl0USCuWJNJQEe3MAOdO) |
+
+Both licenses come with the same files.
 
 Unlimited products, for yourself and for clients. Every update is free for as long as the kit is sold. You may not resell the kit, publish its source or build a competing starter kit with it. The full text is in [EULA.md](EULA.md).
 
 ## Where to buy
 
-The store opens soon. The link will be here. This repository is the product page: it holds the description and
-the screenshots, not the source code.
+Use the links in the table above. You pay through [Polar](https://polar.sh) and then download the ZIP archive. If you
+have ordered here before, Polar first sends a sign-in code to your email.
+
+This repository is the product page: it holds the description and the screenshots, not the source code.
 
 Questions: sourceparcel@gmail.com
