@@ -97,6 +97,9 @@ Unlimited products, for yourself and for clients. Every update is free for as lo
 Use the links in the table above. You pay through [Polar](https://polar.sh) and then download the ZIP archive. If you
 have ordered here before, Polar first sends a sign-in code to your email.
 
+**Refunds:** you receive source code, which can't be returned, so the price is not refundable once you have
+downloaded it, except where the law or Polar's refund policy says otherwise.
+
 This repository is the product page: it holds the description and the screenshots, not the source code.
 
 Questions: sourceparcel@gmail.com
